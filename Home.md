@@ -10,5 +10,5 @@ Plugins > Navigate To > Tabs
 or  
 <kbd>Ctrl</kbd> + <kbd>,</kbd>  
 4. Do you have questions?  
-Contact me by email: young_developer@mail.ru
+Feel free to contact me: young_developer@mail.ru
 
